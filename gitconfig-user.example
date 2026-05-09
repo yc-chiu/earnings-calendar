@@ -1,0 +1,17 @@
+# 使用方式（本機、僅此專案）：
+# 1) 複製此檔為專案根目錄的「.gitconfig-user」（已列入 .gitignore）
+# 2) 依下方註解填寫，並在專案內執行：
+#    git config --local include.path ../.gitconfig-user
+# 3) 若已做過第一次 commit，可更新作者：
+#    git commit --amend --reset-author --no-edit
+#
+# GitHub 專用 noreply 信箱格式（建議）：
+#   到 GitHub → Settings → Emails 查看「Keep my email addresses private」下方的數字形式
+
+[user]
+	name = Your Name For This Repo
+	email = your-id+YourGitHubUsername@users.noreply.github.com
+
+# 若同一台電腦有多個 GitHub 帳號，用「另一把 SSH key」連線時可取消註解：
+# [core]
+#	sshCommand = ssh -i C:/Users/你的帳號/.ssh/id_ed25519_另一個github -o IdentitiesOnly=yes
